@@ -2,6 +2,7 @@
 
 ![线框](https://github.com/qzyun/webE/blob/master/%E5%9B%BE.PNG)
 
+![线框](http://ww2.sinaimg.cn/bmiddle/a56c76b1jw1ety69hvjy3j20wq0kwtai.jpg)
 
 活动图：描述整个过程
 
